@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --body-size: 18px;
+  --body-line: 27px;
+  --body-letter: -0.01em; /* -1%  */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+  }
+
+  body {
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: var(--body-size);
+    line-height: var(--body-line);
+    letter-spacing: var(--body-letter);
+    color: #666666;
+    background-color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    text-transform: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Gloock", serif;
+  }
+
+  .text-brand-yellow {
+    color: var(--brand-yellow);
+  }
+}
+
+@layer components {
+  .heading-gloock {
+    font-family: "Gloock", serif;
+    font-weight: 400;
+    font-size: clamp(32px, 5vw, 80px);
+    line-height: 1;          /* 100% */
+    letter-spacing: -0.03em; /* -3% */
+    margin-bottom: clamp(30px, 4vw, 45px);
+    color: #102141;
+  }
+
+  .body-text {
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 400;
+    font-size: var(--body-size);
+    line-height: var(--body-line);
+    letter-spacing: var(--body-letter); /* -1% */
+    color: #666666;
+    background-color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    text-transform: none;
+  }
+}

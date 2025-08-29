@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --focus: 3px solid #102141;
+}
+:focus-visible {
+  outline: var(--focus);
+  outline-offset: 2px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
